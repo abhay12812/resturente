@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f5f5f5; display: flex; justify-content: center; align-items: center; height: 100vh; }
+        .container { background: #fff; padding: 20px; border-radius: 8px; width: 300px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .container h2 { text-align: center; margin-bottom: 20px; }
+        label { font-weight: bold; }
+        input[type="text"], input[type="password"] { width: 100%; padding: 8px; margin: 5px 0 10px; border: 1px solid #ccc; border-radius: 4px; }
+        button { width: 48%; padding: 10px; border: none; border-radius: 4px; color: #fff; cursor: pointer; }
+        .login { background: teal; }
+        .forgot { background: crimson; }
+        .role { margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Login</h2>
+        <form action="login.php" method="post">
+            <label>Role:</label><br>
+            <input type="radio" name="role" value="admin" checked> Admin
+            <input type="radio" name="role" value="user"> User
+            <br><br>
+            <label>Username:</label>
+            <input type="text" name="username" placeholder="Enter username/email" required>
+            <label>Password:</label>
+            <input type="password" name="password" placeholder="Enter password" required>
+            <div style="display: flex; justify-content: space-between;">
+                <button type="submit" class="login">Login</button>
+                <button type="button" class="forgot">Forgot Password</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
